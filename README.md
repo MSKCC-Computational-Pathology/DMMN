@@ -49,6 +49,7 @@ Please find other pretrained segmentation models using Deep Multi-Magnification 
 * **Ovarian model** [here](https://github.com/MSKCC-Computational-Pathology/DMMN-ovary).
 * **Osteosarcoma model** [here](https://github.com/MSKCC-Computational-Pathology/DMMN-osteosarcoma).
 * **Lung model** [here](https://github.com/davidholab/DMMN-lung).
+* **Pancreatic model** [here](https://github.com/davidholab/DMMN-pancreas).
 
 ## License
 This project is under the CC-BY-NC 4.0 license. See [LICENSE](LICENSE.md) for details. (c) MSK
